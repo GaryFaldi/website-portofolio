@@ -59,15 +59,14 @@ export const experienceData = {
       ],
     },
     {
-      role: "SHE Data & Reporting Intern",
+      role: "Data & Reporting Intern",
       organization: "PT Chakra Jawara",
-      period: "Oktober 2026 – Sekarang",
+      period: "Oktober 2026 – November 2026",
       points: [
-        "Mendukung fungsi Keselamatan, Kesehatan Kerja & Lingkungan Hidup (K3L/SHE) melalui pengolahan, pengelolaan, dan analisis data operasional keselamatan kerja.",
-        "Melakukan persiapan data, pembersihan data (data cleaning), dan pengelolaan data menggunakan Microsoft Excel untuk mendukung kegiatan pelaporan dan pemantauan SHE.",
-        "Mendukung visualisasi data dan pelaporan menggunakan Microsoft Power BI guna menyajikan informasi SHE secara terstruktur dan mudah diakses.",
-        "Memantau dan menganalisis data terkait temuan keselamatan, inspeksi, insiden, serta tindakan korektif untuk mengidentifikasi pola dan wawasan utama.",
-        "Berkolaborasi dengan tim SHE untuk memahami proses bisnis, kebutuhan data, dan alur kerja pelaporan di lingkungan operasional alat berat.",
+        "Supported maintenance operations and equipment monitoring within a workshop facility consisting of 10 maintenance bays.",
+        "Assisted in monitoring equipment maintenance activities, service schedules, and maintenance records.",
+        "Developed interactive Microsoft Power BI dashboards to visualize and present maintenance and operational data.",
+        "Collaborated with Maintenance Support and Parts teams to understand maintenance workflows, spare parts requirements, inventory documentation, and daily workshop operations."
       ],
     },
   ],
