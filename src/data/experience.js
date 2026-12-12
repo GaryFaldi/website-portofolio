@@ -23,7 +23,7 @@ export const experienceData = {
       ],
     },
     {
-      role: "Data & Reporting Intern",
+      role: "Maintenance Support Intern",
       organization: "PT Chakra Jawara",
       period: "Oktober 2026 – November 2026",
       points: [
@@ -58,7 +58,7 @@ export const experienceData = {
       ],
     },
     {
-      role: "Data & Reporting Intern",
+      role: "Maintenance Support Intern",
       organization: "PT Chakra Jawara",
       period: "Oktober 2026 – November 2026",
       points: [
